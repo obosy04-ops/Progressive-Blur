@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <item>org.telegram.messenger</item>
+        <item>org.telegram.messenger.web</item>
+        <item>tw.nekomimi.nekogram</item>
+        <item>com.exteragram.messenger</item>
+        <item>com.radolyn.ayugram</item>
+    </string-array>
+</resources>
